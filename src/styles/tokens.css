@@ -1,0 +1,22 @@
+:root {
+    --bg: #0b0e15;
+    --bg-2: #0f1420;
+    --text: #dbe1ff;
+    --muted: #9aa3b2;
+    --accent: #7c5cff;
+    --accent-2: #00e5ff;
+    --border: #1b2232;
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(0,0,0,0.4);
+  }
+  
+  :root.light {
+    --bg: #f7f8ff;
+    --bg-2: #ffffff;
+    --text: #0d1220;
+    --muted: #5b6270;
+    --accent: #5b6cff;
+    --accent-2: #00c2e8;
+    --border: #e8ebf7;
+  }
+  
